@@ -1,0 +1,24 @@
+{
+  "title": "Maus-Akku",
+  "charging": "wird geladen",
+  "discharging": "entlädt",
+  "unavailable": "nicht erreichbar",
+  "settings": {
+    "show_percent": {
+      "label": "Prozent anzeigen"
+    },
+    "interval": {
+      "label": "Abfrageintervall (Sekunden)"
+    },
+    "low_threshold": {
+      "label": "Warnen ab (%)"
+    },
+    "command": {
+      "label": "Pfad zu secbird"
+    },
+    "device": {
+      "label": "Gerät (PID oder Seriennummer)",
+      "description": "Leer lassen für automatische Auswahl."
+    }
+  }
+}

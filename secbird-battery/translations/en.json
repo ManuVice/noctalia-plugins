@@ -1,0 +1,24 @@
+{
+  "title": "Mouse battery",
+  "charging": "charging",
+  "discharging": "discharging",
+  "unavailable": "not reachable",
+  "settings": {
+    "show_percent": {
+      "label": "Show percentage"
+    },
+    "interval": {
+      "label": "Update interval (seconds)"
+    },
+    "low_threshold": {
+      "label": "Warn below (%)"
+    },
+    "command": {
+      "label": "Path to secbird"
+    },
+    "device": {
+      "label": "Device (PID or serial)",
+      "description": "Leave empty for automatic selection."
+    }
+  }
+}

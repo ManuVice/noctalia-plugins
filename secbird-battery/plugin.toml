@@ -1,0 +1,49 @@
+id           = "manuvice/secbird-battery"
+name         = "Secbird Battery"
+version      = "1.0.0"
+plugin_api   = 3
+author       = "manuvice"
+license      = "MIT"
+icon         = "battery-3"
+description  = "Battery level and charging state of a Razer mouse via secbird."
+tags         = ["hardware"]
+dependencies = ["secbird"]
+
+[[widget]]
+id    = "battery"
+entry = "widget.luau"
+
+  [[widget.setting]]
+  key             = "show_percent"
+  type            = "bool"
+  label_key       = "settings.show_percent.label"
+  default         = true
+
+  [[widget.setting]]
+  key             = "interval"
+  type            = "int"
+  label_key       = "settings.interval.label"
+  default         = 30
+  min             = 5
+  max             = 600
+
+  [[widget.setting]]
+  key             = "low_threshold"
+  type            = "int"
+  label_key       = "settings.low_threshold.label"
+  default         = 20
+  min             = 0
+  max             = 100
+
+  [[widget.setting]]
+  key             = "command"
+  type            = "string"
+  label_key       = "settings.command.label"
+  default         = "secbird"
+
+  [[widget.setting]]
+  key             = "device"
+  type            = "string"
+  label_key       = "settings.device.label"
+  description_key = "settings.device.description"
+  default         = ""

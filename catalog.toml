@@ -1,0 +1,11 @@
+[[plugin]]
+id           = "manuvice/secbird-battery"
+name         = "Secbird Battery"
+version      = "1.0.0"
+author       = "ManuVice"
+license      = "MIT"
+icon         = "battery-3"
+description  = "Battery level and charging state of a Razer mouse via secbird."
+plugin_api   = 3
+tags         = ["hardware"]
+dependencies = ["secbird"]
